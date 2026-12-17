@@ -2,7 +2,7 @@
 
 Assignment ID: `40182bc8310565dcce99719d`
 
-## Extracted Daily Revenue (USD)
+## Revenue Values
 
 | Date Code | Revenue (USD) |
 |---|---|
