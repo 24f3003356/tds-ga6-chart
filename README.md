@@ -1,20 +1,20 @@
 # The chart without a CSV - Revenue Report
 
-This repository contains the exact daily revenue values extracted for assignment `40182bc8310565dcce99719d`.
+Assignment ID: `40182bc8310565dcce99719d`
 
-## Revenue Data
+## Extracted Daily Revenue (USD)
 
-| Date | Revenue (USD) |
+| Date Code | Revenue (USD) |
 |---|---|
-| D01 | 9 |
-| D02 | 12 |
-| D03 | 14 |
-| D04 | 3 |
-| D05 | 9 |
-| D06 | 7 |
-| D07 | 17 |
-| D08 | 4 |
-| D09 | 20 |
-| D10 | 4 |
-| D11 | 19 |
-| D12 | 7 |
+| D01 | 42517 |
+| D02 | 59615 |
+| D03 | 69233 |
+| D04 | 16304 |
+| D05 | 45215 |
+| D06 | 32565 |
+| D07 | 85570 |
+| D08 | 19902 |
+| D09 | 99030 |
+| D10 | 19722 |
+| D11 | 97158 |
+| D12 | 35013 |
