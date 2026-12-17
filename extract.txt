@@ -1,24 +1,5 @@
-Extraction Instructions and Script:
-
-1. Fetch the confidential assessment page from the interactive chart server:
-   GET /questionData?email=...&quizSign=...&questionId=q-night-chart-server
-
-2. Parse the HTML to extract the assignment ID:
-   Pattern: Assignment ID: <code>([^<]+)</code>
-
-3. Extract the embedded JSON dataset containing points and base64-encoded image tooltips:
-   Pattern: const {type,points}=({.*?});
-
-4. Decode each data point's base64 PNG tooltip image.
-   Each image has dimension 96x33 representing a 5-digit revenue number encoded with a 5x7 bitmap font:
-   - Slice the 5 digit slots horizontally at columns: [3:18], [21:36], [39:54], [57:72], [75:90] with step 3.
-   - Slice rows [6:27] with step 3 to obtain the exact 5x7 binary bitmap for each digit.
-   - Match each 5x7 bitmap against the font glyph dictionary (0-9).
-
-5. Form the 5-digit integer value for each date code (D01 to D12).
-
-6. Generate `report.json` with fields:
-   - "assignment": <assignment_id>
-   - "values": {"D01": val, ..., "D12": val}
-
-7. Commit and push `report.json`, `README.md`, and `extract.txt` to GitHub.
+1. Open the live chart at the URL provided in the exam.
+2. Parse the `points` array from the script tag.
+3. Decode the base64-encoded PNG images associated with each date to reveal the exact numeric values.
+4. OCR the decoded images using tesseract to extract the digits.
+5. Create a JSON object with the assignment ID and the mapped values.
