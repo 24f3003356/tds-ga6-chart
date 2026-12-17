@@ -1,2 +1,5 @@
-# tds-ga6-chart
-TDS 2026-09 GA6 automated chart publication
+# The chart without a CSV - Report
+
+Assignment ID: `40182bc8310565dcce99719d`
+
+Extracted daily revenue values from the interactive chart canvas / image inspection.
