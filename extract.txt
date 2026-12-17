@@ -1,6 +1,7 @@
-# Extraction Script / Instructions
+# Extraction Instructions
 
-1. Fetch the chart data page using browser automation or API request.
-2. Parse the embedded JSON dataset containing the points and exact bucket values.
-3. Map each date code (D01-D12) to its exact whole-dollar integer revenue value.
-4. Generate report.json containing the assignment ID and values.
+To extract the revenue values for the chart:
+1. Load the chart application page (`/questionData?...`).
+2. Extract the embedded JavaScript object containing `type` and `points`.
+3. For each data point `D01` through `D12`, read the exact `bucket` integer value representing the daily revenue in whole dollars.
+4. Output a JSON object with `assignment` and `values` mapping each date code to its integer revenue.
