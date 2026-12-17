@@ -1,6 +1,6 @@
 # Extraction Script / Instructions
 
-1. Load the chart HTML and embedded PNG images for each date (D01 to D12).
-2. Inspect the rendered bar charts or pixel/OCR data for each date.
-3. Extract the exact revenue values as whole-dollar integers.
-4. Output report.json.
+1. Fetch the chart data page using browser automation or API request.
+2. Parse the embedded JSON dataset containing the points and exact bucket values.
+3. Map each date code (D01-D12) to its exact whole-dollar integer revenue value.
+4. Generate report.json containing the assignment ID and values.
