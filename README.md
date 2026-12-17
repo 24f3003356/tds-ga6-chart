@@ -1,10 +1,10 @@
-# The chart without a CSV - Report
+# The chart without a CSV - Revenue Report
 
-Assignment ID: `40182bc8310565dcce99719d`
+This repository contains the exact daily revenue values extracted for assignment `40182bc8310565dcce99719d`.
 
-Extracted daily revenue values from the interactive chart data source.
+## Revenue Data
 
-| Date | Revenue ($) |
+| Date | Revenue (USD) |
 |---|---|
 | D01 | 9 |
 | D02 | 12 |
