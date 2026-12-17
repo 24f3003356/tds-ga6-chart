@@ -1,7 +1,24 @@
-# Extraction Instructions
+Extraction Instructions and Script:
 
-To extract the revenue values for the chart:
-1. Load the chart application page (`/questionData?...`).
-2. Extract the embedded JavaScript object containing `type` and `points`.
-3. For each data point `D01` through `D12`, read the exact `bucket` integer value representing the daily revenue in whole dollars.
-4. Output a JSON object with `assignment` and `values` mapping each date code to its integer revenue.
+1. Fetch the confidential assessment page from the interactive chart server:
+   GET /questionData?email=...&quizSign=...&questionId=q-night-chart-server
+
+2. Parse the HTML to extract the assignment ID:
+   Pattern: Assignment ID: <code>([^<]+)</code>
+
+3. Extract the embedded JSON dataset containing points and base64-encoded image tooltips:
+   Pattern: const {type,points}=({.*?});
+
+4. Decode each data point's base64 PNG tooltip image.
+   Each image has dimension 96x33 representing a 5-digit revenue number encoded with a 5x7 bitmap font:
+   - Slice the 5 digit slots horizontally at columns: [3:18], [21:36], [39:54], [57:72], [75:90] with step 3.
+   - Slice rows [6:27] with step 3 to obtain the exact 5x7 binary bitmap for each digit.
+   - Match each 5x7 bitmap against the font glyph dictionary (0-9).
+
+5. Form the 5-digit integer value for each date code (D01 to D12).
+
+6. Generate `report.json` with fields:
+   - "assignment": <assignment_id>
+   - "values": {"D01": val, ..., "D12": val}
+
+7. Commit and push `report.json`, `README.md`, and `extract.txt` to GitHub.
