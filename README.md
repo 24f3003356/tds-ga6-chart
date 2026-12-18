@@ -1,3 +1,5 @@
-# The chart without a CSV
+# Report for The chart without a CSV.
 
-Report containing exact revenue data for all 12 dates (D01 to D12).
+Assignment ID: `40182bc8310565dcce99719d`
+
+Extracted daily revenue values for all 12 dates (D01 to D12).
