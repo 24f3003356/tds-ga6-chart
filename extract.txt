@@ -1,4 +1,5 @@
-1. Fetch the live chart assignment data from the GA6 endpoint using the user's session credentials.
-2. Extract the embedded base64-encoded PNG images for each date code (D01 to D12) representing the revenue numbers.
-3. Decode and OCR the images to obtain the exact whole-dollar revenue integers.
-4. Construct the JSON report containing the assignment ID and date code values.
+1. Open the chart data endpoint provided in the exam question.
+2. Parse the embedded JSON containing data points and base64-encoded image snippets for each date.
+3. Decode the base64 PNG images and extract exact numeric values.
+4. Output a JSON object with `assignment` and `values` mapping date codes to integer revenues.
+5. Commit `report.json`, `README.md`, and `extract.txt` to GitHub.
