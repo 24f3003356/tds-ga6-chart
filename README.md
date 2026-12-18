@@ -1,3 +1,6 @@
 # The chart without a CSV
 
-This report contains the extracted revenue values for all 12 dates (D01 to D02 ... D12) for assignment `40182bc8310565dcce99719d`.
+This repository contains the extracted revenue report for GA6 Question 2 ("The chart without a CSV").
+
+- `report.json`: Contains assignment ID and date-wise whole-dollar integer revenues.
+- `extract.txt`: Instructions for extracting the chart data.
