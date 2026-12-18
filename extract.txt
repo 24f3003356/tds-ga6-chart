@@ -1,5 +1,5 @@
 1. Open the live chart at the URL provided in the exam.
-2. Parse the `points` array from the script tag.
+2. Parse the points array from the script tag in the page.
 3. Decode the base64-encoded PNG images associated with each date to reveal the exact numeric values.
-4. OCR the decoded images using tesseract to extract the digits.
-5. Create a JSON object with the assignment ID and the mapped values.
+4. OCR the decoded images using tesseract or inspect pixel arrays to extract the digits.
+5. Create a JSON object with the assignment ID and the mapped date codes to whole-dollar integers.
