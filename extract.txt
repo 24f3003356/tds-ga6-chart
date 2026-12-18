@@ -1,5 +1,5 @@
-1. Open the chart data endpoint provided in the exam question.
-2. Parse the embedded JSON containing data points and base64-encoded image snippets for each date.
-3. Decode the base64 PNG images and extract exact numeric values.
-4. Output a JSON object with `assignment` and `values` mapping date codes to integer revenues.
-5. Commit `report.json`, `README.md`, and `extract.txt` to GitHub.
+1. Open the live chart at the URL provided in the exam.
+2. Parse the `points` array from the script tag.
+3. Decode the base64-encoded PNG images associated with each date to reveal the exact numeric values.
+4. OCR the decoded images using tesseract to extract the digits.
+5. Create a JSON object with the assignment ID and the mapped values.
