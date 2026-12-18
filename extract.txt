@@ -1,5 +1,5 @@
 1. Open the live chart at the URL provided in the exam.
-2. Parse the `points` array and base64-encoded PNG images embedded in the chart script tag.
-3. Extract exact numeric values using image processing / OCR on the decoded PNG images.
-4. Map each date code (D01-D12) to its exact whole-dollar revenue integer.
-5. Publish `report.json`, `README.md`, and `extract.txt` in a single commit.
+2. Parse the `points` array from the script tag.
+3. Decode the base64-encoded PNG images associated with each date to reveal the exact numeric values.
+4. OCR the decoded images using tesseract to extract the digits.
+5. Create a JSON object with the assignment ID and the mapped values.
