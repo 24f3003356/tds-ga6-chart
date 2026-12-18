@@ -1,4 +1,4 @@
-1. Fetch the interactive chart data embedded in the chart page.
-2. Decode base64 PNG images for each date code (D01-D12).
-3. Extract exact whole-dollar integer values from the chart images.
-4. Output report.json with assignment ID and values mapping.
+1. Access the interactive chart data URL.
+2. Parse the embedded data points and decode base64 chart images for each date.
+3. Extract exact numeric revenue values for D01-D12.
+4. Save the mapping as JSON in `report.json`.
