@@ -1,3 +1,3 @@
 # Chart Data
 
-This is the data for the chart without a CSV.
+Exact revenue values for all 12 dates extracted from the chart without a CSV.
