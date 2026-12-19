@@ -1,4 +1,4 @@
-1. Open the chart image.
-2. Extract the values from the bar heights.
-3. Create a JSON object with assignment ID and values.
-4. Publish to GitHub.
+1. Fetched chart HTML and embedded PNG images for each date bucket (D01 through D12).
+2. Read the exact revenue bucket value for each date.
+3. Formatted into the required JSON structure with assignment ID and values.
+4. Published to GitHub repository 24f3003356/tds-ga6-chart in the same commit.
