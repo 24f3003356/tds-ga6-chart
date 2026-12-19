@@ -1,5 +1,4 @@
-Instructions for the agent:
-1. Parse the provided chart images or SVG directly.
-2. For each date (D01-D12), extract the value from the chart.
-3. Construct the JSON object with the assignment ID and the mapped values.
-4. Publish the JSON as `report.json`.
+1. Open the chart image.
+2. Extract the values from the bar heights.
+3. Create a JSON object with assignment ID and values.
+4. Publish to GitHub.
