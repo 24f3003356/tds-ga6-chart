@@ -1,3 +1,7 @@
-# The chart without a CSV
+# Chart Data
 
-Report containing extracted revenue values for all 12 dates (D01 to D12).
+Exact revenue values for all 12 dates extracted from the chart without a CSV assignment.
+
+## Files
+- `report.json`: Contains assignment ID and date revenue values.
+- `extract.txt`: Instructions / script used for extraction.
