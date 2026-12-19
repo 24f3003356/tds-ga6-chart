@@ -1,3 +1,2 @@
-# Chart Data Extraction
-
-Extracted revenue data for the chart.
+# Chart Data
+This is the data for the chart without a CSV.
