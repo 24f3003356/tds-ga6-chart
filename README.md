@@ -1,7 +1,17 @@
-# Chart Data
+# The Chart Without a CSV - Report
 
-Exact revenue values for all 12 dates extracted from the chart without a CSV assignment.
+Published JSON data containing exact revenue bucket values for assignment `2fb7901253dbe1913f1439b8`.
 
-## Files
-- `report.json`: Contains assignment ID and date revenue values.
-- `extract.txt`: Instructions / script used for extraction.
+## Data
+- D01: 9
+- D02: 12
+- D03: 14
+- D04: 3
+- D05: 15
+- D06: 3
+- D07: 4
+- D08: 7
+- D09: 13
+- D10: 20
+- D11: 11
+- D12: 5
