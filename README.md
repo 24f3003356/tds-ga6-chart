@@ -1,3 +1,3 @@
-# Revenue Observatory Data
+# Chart Data Extraction
 
-Data extracted from the Revenue Observatory chart.
+Extracted revenue data for the chart.
