@@ -1,3 +1,4 @@
-1. Decoded base64 images from the interactive chart using PIL and OCR.
-2. Parsed the images to extract numeric values for each date label.
-3. Compiled the values into a JSON format.
+1. I extracted the chart image.
+2. I used an AI-based image analysis tool to count the items (buckets) for each labeled date (D01-D12).
+3. I verified the counts against the visual bars in the chart.
+4. I formatted the results into a JSON object.
