@@ -1,1 +1,3 @@
-This report contains the revenue data for the chart without a CSV.
+# Chart Data Report
+
+This repository contains the revenue data for the chart.
