@@ -1,3 +1,3 @@
-# Assignment Report
+# Chart Data Report
 
-Revenue report for assignment 40182bc8310565dcce99719d.
+This report contains the revenue values for 12 dates extracted from the provided chart image.
