@@ -1,4 +1,3 @@
-1. Fetched chart HTML and embedded PNG images for each date bucket (D01 through D12).
-2. Parsed and read the exact revenue bucket value for each date from the visual chart data.
-3. Formatted into the required JSON structure with assignment ID and values.
-4. Published report.json, README.md, and extract.txt to GitHub repository 24f3003356/tds-ga6-chart.
+1. Decoded base64 images from the interactive chart using PIL and OCR.
+2. Parsed the images to extract numeric values for each date label.
+3. Compiled the values into a JSON format.
