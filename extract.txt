@@ -1,4 +1,1 @@
-1. I extracted the chart image.
-2. I used an AI-based image analysis tool to count the items (buckets) for each labeled date (D01-D12).
-3. I verified the counts against the visual bars in the chart.
-4. I formatted the results into a JSON object.
+To extract the data: 1. Parse the image or use the provided data source. 2. Map the labels D01-D12 to their corresponding integer values found in the chart.
