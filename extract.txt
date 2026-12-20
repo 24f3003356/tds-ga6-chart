@@ -1,1 +1,6 @@
-To extract the data: 1. Parse the image or use the provided data source. 2. Map the labels D01-D12 to their corresponding integer values found in the chart.
+Instructions:
+1. Open the chart.
+2. Get the bucket values for each date.
+3. Multiply by 1000 to get the revenue in dollars.
+4. Create a JSON with 'assignment' and 'values' fields.
+5. Publish to GitHub.
